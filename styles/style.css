@@ -308,9 +308,12 @@
                 padding-bottom: 20px;
             }  
 
-
             a, a:visited {
                 color: var(--dark-accent);
+            }
+
+            a:hover {
+                text-decoration-color: var(--color-hover-02);
             }
         }
     }
