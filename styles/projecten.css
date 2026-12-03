@@ -17,7 +17,7 @@
             width: 500px;
             height: 300px;
             object-fit: cover;
-            display:block;
+            display: block;
             border: 1px solid var(--color-neutral);
             border-bottom: none;
             border-radius: 5px 5px 0px 0px;
@@ -28,7 +28,7 @@
                 display: grid;
                 grid-template-columns: 1fr 1fr;  
                 background-color: var(--light);
-                width:500px;
+                width: 500px;
                 height: 50px;
                 border-radius: 0px 0px 5px 5px;
                 border: 1px solid var(--color-neutral);
@@ -114,15 +114,15 @@
             gap: 100px;
             border-top: 1px solid var(--color-neutral);
             padding-bottom: 60px;
-            margin-left:-160px;
-            margin-right:-160px;
+            margin-left: -160px;
+            margin-right: -160px;
             border-bottom: 1px solid var(--color-neutral);
             }
 
         /* Dit is voor de tekst gedeelte in het blokje article met informatie over de week     */
             article .tekstkolom {
-                margin-left:160px;
-                margin-right:160px;
+                margin-left: 160px;
+                margin-right: 160px;
                 color: var(--dark-accent);
                 padding-top: 60px;
             }
@@ -146,8 +146,8 @@
         /* In dit blokje zit informatie met info over het eindresultaat en foto             */
             .eindresultaat {
             display: flex;
-            margin-left:-160px;
-            margin-right:-160px;
+            margin-left: -160px;
+            margin-right: -160px;
             border-bottom: 1px solid var(--color-neutral);
             gap: 50px;
             padding: 50px 0;
@@ -169,19 +169,19 @@
 
                 /* De link naar het eindresultaat */
                     .eindresultaat a, a:visited {
-                        color:var(--color-link);
+                        color: var(--color-link);
                         text-decoration: none;
                         transition-duration: 0.5s;
                         }
 
                 /* De pijl naast de link voor eindresultaat */    
                     .eindresultaat span {
-                        color:var(--color-link);
+                        color: var(--color-link);
                         }
 
                     /* De link tekst hover naar het eindresultaat  */
                         .eindresultaat a:hover {
-                            color:var(--color-hover-02);
+                            color: var(--color-hover-02);
                             text-decoration: none;
                             }
 
@@ -227,7 +227,7 @@
                     .journal .project-info {
                     font-size: 15px;
                     font-style: italic;
-                    padding-top:0px;
+                    padding-top: 0px;
                     padding-bottom: 20px;
                     }
 
@@ -271,7 +271,7 @@
 
                 /* Deze link tag hoort bij bronnen linkjes */
                     .journal details a {
-                    color:var(--dark-accent);
+                    color: var(--dark-accent);
                     text-decoration: underline;
 
                         &:hover {
