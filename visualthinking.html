@@ -765,13 +765,39 @@
         <summary> Woensdag 2 december 2026 </summary>
           <p class="project-info"> Sprint 5: Fix the Flow | Project: Interactive Website | Workshop: Programming User Interaction </p>
             <h3> Wat heb ik gedaan?</h3>
-              <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint fugiat asperiores perferendis non, 
-              suscipit necessitatibus aut adipisci recusandae obcaecati. Culpa quaerat eius, deleniti fuga vitae soluta quidem tempora iure facilis! </p>
-            <h3>ONDERWERP</h3>
-              <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Necessitatibus, omnis aliquam, itaque earum doloremque porro mollitia, 
-              sapiente velit consequatur placeat non asperiores eligendi recusandae praesentium in sunt beatae tempora nulla?</p>
-            <h3> Notes</h3>
-              <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint fugiat asperiores perferendis non.</p>
+              <p> We kregen uitleg over de console en DOM. Daarna hebben we in de devtools bij console gekeken op onze website en dingen uitgevoerd. Toen kregen we uitleg hoe we de 3 stappenplan moeten toepassen in de code editor. De docent liet zien hoe hij het deed met een button en tekst die tevoorschijn komt en weer weggaat als je op de button drukt. En je kunt ook een transition toevoegen met rotate en/of translate. </p>
+              <p>Ik heb de opdracht gedaan in een codepen. Daarna uitleg over comments naar code en toen zelf aan de slag gegaan. Ik had al code in JavaScript, maar die heb ik weggehaald en in comments geplaatst wat de 3 stappen zijn voor de interactie. Tijdens de uitleg heb ik aantekeningen gemaakt.</p>
+            <h3>Verwerk de aantekeningen die je vandaag hebt gemaakt</h3>
+              <p>Document Object Model (DOM) is de structuur in de HTML ook wel DOM tree genoemd. Met JavaScript kun je micro interacties maken.</p>
+              <h4>Demo Joost - tips</h4>
+              <ul>
+                <li>Idee: Tekstje verschiijnt als je op de button element drukt en als je er weer op drukt, dan gaat de tekst (de p) weer weg.</li>
+                <li>Hij liet eerst zien dat het script bestand na het CSS bestand staat in de head.</li>
+                <li>Maar doordat die boven de HTML (DOM) staat leest die eerst de javascript en kan die dus niet de DOM lezen. Met defer zeg je dat de script pas moet laden als de DOM is geladen dus dan kan die wel bovenaan. </li>
+                <il>Je kunt ook de script linken aan het einde van de body. Dan wordt eerst de DOM geladen en daarna de script. Dus dan kan alles geladen worden.</il>
+                <li>Je kunt testen of JavaScript bestand goed is gelinkt met console.log(). Daarmee kun je ook testen of elementen goed zijn.</li>
+                <li>'Document.' alles wat bij het HTML document hoort. Je ziet alles wat in het document staat.</li>
+                <li>Met opacity property in de css kun je ook iets uitbeeld doen met 'opacity: 0'.  En om hem weer te laten zien kun je 'opacity: 1' doen.</li>
+                <li>Toggle is om iets te laten zien en verbergen. Als je alleen add doet dan kun je alleen laten zien. Dan zou je remove moeten toevoegen.</li>
+              </ul>
+              <h4>Demo Joost - stappen</h4>
+              <p>Je maakt eerst de HTML op. Hij heeft een button element en een p element met een class. In de css zet je de classs met de property dat die niet zichtbaar is zoals opacity 0 of display none. En je maakt dan een nieuwe class in de css met de property als die zichtbaar is en dat is dan is opacity 1 en display op block.</p>
+              <ol>
+                <li>Select: Selecteren button uit de DOM (HTML) - dat doe je met: document.querySelector('button')</li>
+                <li>Event: Daarna voeg je een event toe - dat doe je met: document.querySelector('button').addEventListener('click') function (). Function = dat geeft aan wat er gaat gebeuren als de gebruiker op de button drukt.</li>
+                <li>Class =  Dat voeg je toe voor de animatie van de interactie - dat doe je dan met: " document.querySelector('p').classlist.toggle('toggle')</li>
+              </ol>
+              <p>Aan de interactie kun je een animatie toevoegen zoals op de p element in de css: transition: opacity 1s; Met translate kun je elementen op de Y en Z as verplaatsen. En in dit geval als je op de button drukt. Met rotate kun je een element draaien.</p>
+              <h4>Demo Joost - Variable code in JS</h4>
+              <p>In JS kun je ook custom properties maken. Dat maakt het overzichtelijk en je kunt het op meerdere button opvragen. Je doet het zo:</p>
+              <ul>
+                <li>Variable code: const para = document.querySelector('p')</li>
+                <li>En dan ziet het er zo uit: para.classList.toggle('toggle');</li>
+              </ul>
+            <h3> De workshop van vandaag bestond uit 3 opdrachten: de Console, het 3 stappenplan, en van Comments naar Code. Hoe ver je bent gekomen met deze opdrachten? </h3>
+              <p> Ik heb alle opdrachten gedaan. In de website van de opdrachtgever had ik al JavaScript code staan, maar die heb ik weggehaald. Daar heb ik de comments geplaatst met de 3 stappen en alvast een begin gemaakt met de interactie.</p>
+            <h3>Ben je al begonnen met de deeltaak JS Fundamentals? Plan wanneer je deze week gaat werken aan de lessen Basic Operations en Basic functions</h3>
+            <p>Ik ben daar nog niet mee begonnen. Het werd maandag verteld, maar dinsdag was ik met andere school dingen bezig die wat belangrijker waren. Maar ik ga er aan de lessen Basic Operations en Basic functions beginnen in het weekend.</p>
       </details>
 
       <details name="sprint-accordion">
