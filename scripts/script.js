@@ -1,1 +1,30 @@
+let button = document.querySelector("button")
 
+button.addEventListener("click", (event) => {
+  console.log(event.type);      // "click"
+  console.log(event.target);    // element clicked
+  console.log(event.timeStamp); // when element was created
+    console.log(event.screenX); //horizontale positie van de pointer
+    console.log("hij doet het")
+});
+
+let hallo = document.querySelector(".hallo")
+
+hallo.addEventListener("mouseover", (event) => {
+  console.log(event.type);      // "click"
+  console.log(event.target);    // element clicked
+  console.log(event.timeStamp); // when element was created
+    console.log(event.screenX); //horizontale positie van de pointer
+    console.log("het werkt")
+});
+
+
+let developer = document.querySelector(".developer")
+
+developer.addEventListener("keydown", (event) => {
+  console.log(event.type);      // "click"
+  console.log(event.target);    // element clicked
+  console.log(event.timeStamp); // when element was created
+    console.log(event.screenX); //horizontale positie van de pointer
+    console.log("aya")
+});
