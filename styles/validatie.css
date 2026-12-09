@@ -1,0 +1,12 @@
+input {
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+input:hover {
+    border: 1px solid blue;
+}
+
+input:focus {
+    border: 1px solid purple;
+}
