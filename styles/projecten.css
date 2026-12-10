@@ -284,7 +284,7 @@
                        padding-left: 30px;
                     }
 
-                    /* Styling op 14 september de kolom */        
+                    /* Foto in de details 14 september    */       
                         .visuele {
                         display: flex;
                         margin-top: -10px;
@@ -297,7 +297,7 @@
                             padding-top: 40px;           
                             }
 
-                    /* Foto in de details bij dag 23 september / 26 oktober */
+                    /* Foto in de details bij 23 september & 26 oktober */
                     .fotoscheckout {
                         display: flex;
                         gap: 20px;
@@ -308,14 +308,14 @@
                             object-fit: cover;
                         }
 
-                    /* Foto in de details bij dag 30 september */  
+                    /* Foto in de details bij 30 september */  
                     .screenshot {
                         height: 300px;
                         width: auto;
                         object-fit: cover;
                     }
 
-                    /* Foto in de details bij dag 9 november */  
+                    /* Foto in de details bij 9 november */  
                     .meme {
                         display: flex;
                         gap: 20px;
