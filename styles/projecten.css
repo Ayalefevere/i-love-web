@@ -288,25 +288,25 @@
                         .visuele {
                         display: flex;
                         margin-top: -10px;
-                        }
 
-                        /* Foto in de details bij dag 14 september    */    
-                            .visuele img {
+                        img {
                             width: auto;
                             height: 270px;
                             padding-top: 40px;           
                             }
+                        }
 
                     /* Foto in de details bij 23 september & 26 oktober */
                     .fotoscheckout {
                         display: flex;
                         gap: 20px;
 
-                        .fotoscheckout img {
+                         img {
                             height: auto;
                             width: 200px;
                             object-fit: cover;
                         }
+                    }     
 
                     /* Foto in de details bij 30 september */  
                     .screenshot {
