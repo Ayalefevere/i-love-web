@@ -327,8 +327,13 @@
                         }
                     }
 
-                            
+                    /* Foto in de details bij 9 december */  
+                    .voorbeeld {
+                        height: auto;
+                        width: 500px;
+                    }                            
 
+                    
 /* Dit is voor de back to top button */
 
     /* Dit zorgt ervoor dat de scroll naar boven mooi gaat */
