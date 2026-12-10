@@ -279,6 +279,10 @@
                         }
                     } 
 
+                    /* Voor alle foto's in de details    */       
+                    img {
+                       padding-left: 30px;
+                    }
 
                     /* Styling op 14 september de kolom */        
                         .visuele {
@@ -296,9 +300,7 @@
                     /* Foto in de details bij dag 23 september / 26 oktober */
                     .fotoscheckout {
                         display: flex;
-                        padding-left: 30px;
                         gap: 20px;
-                    }     
 
                         .fotoscheckout img {
                             height: auto;
@@ -310,7 +312,6 @@
                     .screenshot {
                         height: 300px;
                         width: auto;
-                        padding-left: 30px;
                         object-fit: cover;
                     }
 
@@ -318,7 +319,6 @@
                     .meme {
                         display: flex;
                         gap: 20px;
-                        padding-left: 30px;
                         padding-top: 30px;
 
                         img {
