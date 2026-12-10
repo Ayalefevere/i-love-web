@@ -1,12 +1,45 @@
-input {
+form {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    background-color: rgb(142, 194, 249);
+}
+
+button {
+    width: 80px;
+    margin-bottom: 20px;
+    background-color: rgb(125, 114, 245);
+    border-radius: 5px;
+    color: white;
+}
+
+input[type="search"] {
     border: 1px solid black;
     border-radius: 5px;
+    width: 200px;
 }
 
-input:hover {
-    border: 1px solid blue;
+input[type="email"]:hover {
+    border: 2px solid blue;
 }
 
-input:focus {
-    border: 1px solid purple;
+input[type="email"]:focus {
+    border: 2px solid purple;
 }
+
+input:user-invalid{
+  border: 2px solid red;
+  background-color: rgb(241, 166, 158);
+}
+
+input:user-valid {
+  border: 2px solid green;
+  background-color: rgb(171, 242, 171);
+}
+
+input:user-valid + span::before {
+  content: "✓" / "oké";
+  margin-left: 5px;
+  color: green;
+}
+
