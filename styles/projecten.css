@@ -21,6 +21,7 @@
             border: 1px solid var(--color-neutral);
             border-bottom: none;
             border-radius: 5px 5px 0px 0px;
+            padding-left: 0;
             }
 
         /* Vlak voor het onderste gedeelte dus onder de foto     */
