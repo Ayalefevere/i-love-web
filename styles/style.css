@@ -198,6 +198,16 @@
             padding-left: 160px;
         }
 
+        a, a:visited {
+            text-decoration: none;
+            color: var(--color-link);
+
+            &:hover {
+                color: var(--color-hover-02);
+                transition-duration: 0.5s;
+            }
+        }
+
         img {
             height: 400px;
             width: auto;
