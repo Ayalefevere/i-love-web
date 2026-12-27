@@ -95,10 +95,9 @@
                 transition-duration: 0.5s;
                 }
 
-                /* De pijl naast de link voor eindresultaat */    
-                .project-header span {
-                    color: var(--color-link);
-                    }
+            .project-header a:before {
+                content: '➔';
+            }
 
             /* Project header link naar repo hover */
                 .project-header a:hover {
@@ -118,7 +117,7 @@
             margin-left: -160px;
             margin-right: -160px;
             border-bottom: 1px solid var(--color-neutral);
-            }
+        }
 
         /* Dit is voor de tekst gedeelte in het blokje article met informatie over de week     */
             article .tekstkolom {
@@ -203,7 +202,7 @@
     /* BLOGS /LEARNING JOURNAL                */
     /* Voor de styling van het vlak als de dropdown dicht is. */
         .journal {
-        margin-bottom: 50px;
+            margin-bottom: 50px;
         }  
 
         .journal summary {
