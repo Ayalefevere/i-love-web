@@ -176,22 +176,7 @@
             text-underline-offset: 7px;
         }
     }
-                     
-/* FOOTER        */
 
-    footer {
-        background-color: var(--dark-accent);
-        box-sizing: border-box;
-        margin-top: 70px;
-
-        p {
-            padding-left: 50px;
-            padding-top: 20px;
-            padding-bottom: 20px;  
-            margin-bottom: 0px;
-            margin-top: 0px;
-            font-size: 14px;  
-            color: var(--light);
     body:has(.NavMobile.is-open) {
         overflow: hidden;
     }
@@ -469,6 +454,28 @@
                 text-decoration: underline;
                 text-decoration-color: var(---light-accent);
                 text-underline-offset: 3px;
+            }
+        }
+    }
+
+
+/* FOOTER        */
+
+    footer {
+        background-color: var(--dark-accent);
+        margin-top: 70px;
+
+        p {
+            padding-left: 50px;
+            padding-top: 20px;
+            padding-bottom: 20px;  
+            margin-bottom: 0px;
+            margin-top: 0px;
+            font-size: 14px;  
+            color: var(--light);
+
+            @media (min-width: 1024px) {
+                padding-left: 70px;
             }
         }
     }
