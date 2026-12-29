@@ -339,11 +339,6 @@
                         }
                     } 
 
-                    /* Voor alle foto's in de details    */       
-                    img {
-                       padding-left: 30px;
-                    }
-
                     /* Foto in de details 14 september    */       
                         .visuele {
                         display: flex;
@@ -352,7 +347,8 @@
                         img {
                             width: auto;
                             height: 270px;
-                            padding-top: 40px;           
+                            padding-top: 40px;     
+                            padding-left: 30px;      
                             }
                         }
 
@@ -365,6 +361,7 @@
                             height: auto;
                             width: 200px;
                             object-fit: cover;
+                            padding-left: 30px;      
                         }
                     }     
 
@@ -373,6 +370,7 @@
                         height: 300px;
                         width: auto;
                         object-fit: cover;
+                        padding-left: 30px;      
                     }
 
                     /* Foto in de details bij 9 november */  
@@ -384,6 +382,7 @@
                         img {
                             height: auto;
                             width: 200px;
+                            padding-left: 30px;      
                         }
                     }
 
@@ -391,6 +390,7 @@
                     .voorbeeld {
                         height: auto;
                         width: 500px;
+                        padding-left: 30px;      
                     }                            
 
                     
