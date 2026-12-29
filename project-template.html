@@ -7,6 +7,8 @@
     <link rel="icon" type="image/png" href="images/Logo-aya.png">
     <link rel="stylesheet" href="styles/style.css">
     <link rel="stylesheet" href="styles/projecten.css">
+
+    <script src="scripts/menu.js" defer></script>
 </head>
 <body>
     
@@ -17,15 +19,28 @@
       <a href="index.html"> <img src="images/Logo-aya.png" alt="Logo van Aya Lefevere"></a>
     </div>  
 
-    <nav> 
+    <!-- Hamburger menu -->
+    <button class="hamburger-button"><img src="images/hamburger-menu-icon.svg" alt="Open navigatiemenu"></button>
+
+    <button class="sluit-button"><img src="images/sluit-symbol_white.svg" alt="Sluit navigatiemenu"></button>
+
+    <nav class="NavMobile"> 
         <ul>
             <li><a href="index.html">Home </a> </li>
-            <li><a href="projecten.html">Projecten </a> </li> 
+            <li><a href="projecten.html">Projecten </a> </li>
+            <li><a href="we-love-web.html">We Love Web </a> </li>    
+            <li><a href="oefenpaginas.html">Oefenpagina's </a> </li> 
             <li><a href="vragenlijst-blok2.html">Vragenlijst blok 2 </a> </li>    
-            <li><a href="we-love-web.html">We Love Web </a> </li>      
-            <li><a href="oefenpaginas.html">Oefenpagina's </a> </li>                
-            <!-- Bronnen pagina is voor nu niet belangrijk dus ontzichtbaar               -->
-            <!-- <li><a href="bronnen.html">Bronnen </a> </li> -->
+        </ul>
+    </nav>
+
+    <nav class="NavDesktop"> 
+        <ul>
+            <li><a href="index.html">Home </a> </li>
+            <li><a href="projecten.html">Projecten </a> </li>
+            <li><a href="we-love-web.html">We Love Web </a> </li>    
+            <li><a href="oefenpaginas.html">Oefenpagina's </a> </li> 
+            <li><a href="vragenlijst-blok2.html">Vragenlijst blok 2 </a> </li>    
         </ul>
     </nav>
 
