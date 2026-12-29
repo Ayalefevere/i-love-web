@@ -306,25 +306,39 @@
 
         .containerproject {
             display: grid;
-            grid-template-columns: 1fr 1fr 1fr;
-            width: 80%;
-            height: 300px;
-            margin-left: auto;
-            margin-right: auto;
-            column-gap: 40px;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            margin-left: 160px;
+            margin-right: 160px;
+
+            @media (min-width: 768px){
+                grid-template-columns: 1fr 1fr 1fr;
+                width: 80%;
+                height: 300px;
+            }
 
             article {
-                max-width: 370px;
-                height: 250px;
+                max-width: 280px;
+                height: 210px;
                 display: grid;
                 background-color: var(--light);
                 border: 1px solid var(--color-neutral);
                 border-radius: 5px;
 
+                @media (min-width: 1024px) { 
+                max-width: 370px;
+                height: 250px;
+                }
+
                 img {
+                    width: 280px;
+                    height: 150px;
+                    object-fit: cover;
+
+                    @media (min-width: 1024px) { 
                     width: 370px;
                     height: 200px;
-                    object-fit: cover;
+                    }
                 }
 
                 h3 {
@@ -336,17 +350,21 @@
 
             /* Voor de tekst om naar alle projecten te gaan     */
             a, a:visited {
+                padding-right: 10px;
                 text-decoration: none;
                 justify-self: flex-end;
-                grid-column: 1 / -1; 
                 color: var(--dark-accent);
-                padding-right: 10px;
-            }
 
-            a:hover {
+                @media (min-width: 768px){
+                margin-right: 15px;
+                grid-column: 1 / -1; 
+                }
+
+                &:hover {
                 color: var(--color-hover-01);
                 transform: translateY(-2px); 
                 transition: transform 0.2s ease;
+            }
             }
         }
     }
