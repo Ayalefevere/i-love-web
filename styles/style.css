@@ -205,9 +205,9 @@
         border-bottom: 1px solid var(--color-neutral);
 
         @media (min-width: 1024px) {
-        margin-left: -160px;
-        margin-right: -160px;
-        height: 300px;
+            margin-left: -160px;
+            margin-right: -160px;
+            height: 300px;
         }
 
         h1 {
@@ -236,23 +236,17 @@
     .voorstellen {
         margin-left: -160px;
         margin-right: -160px;    
+        padding-left: 160px;
+        padding-right: 160px;
+        border-bottom: 1px solid var(--color-neutral);
+
+        @media (min-width: 1024px){
+        padding-left: 0;
+        padding-right: 0;    
         display: flex;
         gap: 100px;
         border-bottom: 1px solid var(--color-neutral);
         padding-bottom: 50px;
-
-        section {
-            padding-top: 100px;
-        }
-
-        h2 {
-            padding-left: 160px;
-            color: var(--dark-accent);
-        }
-
-        p {
-            font-size: 20px;
-            padding-left: 160px;
         }
 
         a, a:visited {
@@ -266,10 +260,34 @@
         }
 
         img {
+            height: 300px;
+            width: auto;
+            padding-right: 200px;
+            padding-top: 20px;
+            padding-bottom: 50px;
+
+            @media (min-width: 1024px){
             height: 400px;
             width: auto;
             padding-right: 200px;
             padding-top: 50px;
+            } 
+        }
+
+        @media (min-width: 1024px){
+        section {
+            padding-top: 100px;
+        }
+
+        h2 {
+            padding-left: 160px;
+            color: var(--dark-accent);
+        }
+
+        p {
+            font-size: 20px;
+            padding-left: 160px;
+        }
         }
     }
 
