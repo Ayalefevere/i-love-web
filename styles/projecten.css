@@ -4,450 +4,434 @@
     white-space: pre-line;
 }
 
-/* In dit blokje staan de 4 kaarten van projecten     */
-    .project {
-        display: grid;
-        grid-template-columns: 1fr;
-        column-gap: 80px;
-        row-gap: 50px;
+/* In dit blokje staan de 4 kaarten van projecten met de foto van het project, 
+naam en een button om naar de pagina te gaan van het project     */
 
-        @media (min-width: 1024px){
-            grid-template-columns: 1fr 1fr;
-        }
+.project {
+    display: grid;
+    grid-template-columns: 1fr;
+    column-gap: 80px;
+    row-gap: 50px;
+
+    @media (min-width: 1024px){
+        grid-template-columns: 1fr 1fr;
     }
 
-    /* Styling voor de foto in de card     */
+    .card img {
+        width: 100%;
+        height: 80%;
+        object-fit: cover;
+        display: block;
+        border: 1px solid var(--color-neutral);
+        border-bottom: none;
+        border-radius: 5px 5px 0px 0px;
+        padding-left: 0;
+    }
 
-        .project .card img {
-                width: 100%;
-                height: 80%;
-                object-fit: cover;
-                display: block;
-                border: 1px solid var(--color-neutral);
-                border-bottom: none;
-                border-radius: 5px 5px 0px 0px;
-                padding-left: 0;
-        }
+        .card-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;  
+            background-color: var(--light);
+            width: 100%;
+            height: 80px;
+            border-radius: 0px 0px 5px 5px;
+            border: 1px solid var(--color-neutral);
+            border-top: none;
+            align-items: start;       
+            
+            @media (min-width: 550px){
+                height: 60px;
+            } 
 
-        /* Vlak voor het onderste gedeelte dus onder de foto     */
-            .project .card-content {
-                display: grid;
-                grid-template-columns: 1fr 1fr;  
-                background-color: var(--light);
-                width: 100%;
-                height: 80px;
-                border-radius: 0px 0px 5px 5px;
-                border: 1px solid var(--color-neutral);
-                border-top: none;
-                align-items: start;       
-                
-                @media (min-width: 550px){
-                    height: 60px;
+            @media (min-width: 1024px){
+                height: 70px;
+            }  
+            
+            @media (min-width: 1200px){
+                height: 50px;
+            } 
+            
+            h2 {
+                padding-left: 15px;
+                padding-top: 0px;
+                font-size: 18px;
+                color: var(--dark-accent);
+            }  
+            
+            a, a:visited {
+                width: 120px;
+                height: 30px;
+                background-color: var(--color-interactive-light);
+                border-radius: 5px;
+                cursor: pointer;
+                margin-top: 10px;
+                position: relative;
+                left: 15%;
+                transition-duration: 1s;
+                font-size: 14px;
+                text-decoration: none;
+                color: var(--dark-accent);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+
+                @media (min-width: 400px){
+                    left: 20%;
                 } 
 
+                @media (min-width: 500px){
+                    left: 35%;
+                } 
+
+                @media (min-width: 600px){
+                    left: 45%;
+                } 
+
+                @media (min-width: 768px){
+                    left: 55%;
+                } 
+
+                @media (min-width: 850px){
+                    left: 60%;
+                }  
+
                 @media (min-width: 1024px){
-                    height: 70px;
+                    left: 30%;
                 }  
-                
-                @media (min-width: 1200px){
-                    height: 50px;
-                }  
-            }
 
-            /* De tekst in de card     */
-                .project .card-content h2 {
-                    padding-left: 15px;
-                    padding-top: 0px;
-                    font-size: 18px;
-                    color: var(--dark-accent);
-                    }
-
-            /* De button in de card     */        
-                .card .card-content a, a:visited {
-                    width: 120px;
-                    height: 30px;
-                    background-color: var(--color-interactive-light);
-                    border-radius: 5px;
-                    cursor: pointer;
-                    margin-top: 10px;
-                    position: relative;
-                    left: 15%;
-                    transition-duration: 1s;
-                    font-size: 14px;
-                    text-decoration: none;
-                    color: var(--dark-accent);
-                    display: flex;
-                    justify-content: center;
-                    align-items: center;
-
-                    @media (min-width: 400px){
-                        left: 20%;
-                    } 
-
-                    @media (min-width: 500px){
-                        left: 35%;
-                    } 
-
-                    @media (min-width: 600px){
-                        left: 45%;
-                    } 
-
-                    @media (min-width: 768px){
-                        left: 55%;
-                    } 
-
-                    @media (min-width: 850px){
-                        left: 60%;
-                    }  
-
-                    @media (min-width: 1024px){
-                        left: 30%;
-                    }  
-
-                   @media (min-width: 1100px){
-                        left: 35%;
-                    }
-
-                    @media (min-width: 1200px){
-                        left: 40%;
-                    }    
-                    
-                    @media (min-width: 1300px){
-                        left: 54%;
-                    }   
+                @media (min-width: 1100px){
+                    left: 35%;
                 }
-                
 
-                .card-content a:hover {
+                @media (min-width: 1200px){
+                    left: 40%;
+                }    
+                
+                @media (min-width: 1300px){
+                    left: 54%;
+                }   
+
+                &:hover {
                 background-color: var(--dark-accent);
                 color: var(--light);
                 transform: translateX(3px); 
                 transition: transform 0.2s ease;
-                }
+                }                
+            }
+        }  
+    }
 
                 
 /* PROJECT PAPGINA  */
-    .project-header h1 {
+
+.project-header {
+    padding-bottom: 50px;
+
+    h1 {
         margin-bottom: 0px;
         color: var(--dark-accent);
+    }
+
+    .sprint-info {
+        color: var(--dark-accent);
+        margin-bottom: 50px;
+    }  
+
+    a, a:visited {
+        color: var(--color-link);
+        text-decoration: none;
+        transition-duration: 0.5s;
+
+        &:before {
+            content: '➔';
         }
 
-    /* Info over de sprint en datum     */
-        .sprint-info {
+        &:hover {
+            color: var(--color-hover-02);
+            text-decoration: none;
+        }
+    }
+}
+
+         
+    /* WEEK BESCHRIJVING VAN DE SPRINT          */
+
+    article {
+        display: flex;
+        gap: 100px;
+        border-top: 1px solid var(--color-neutral);
+        padding-bottom: 60px;
+        margin-left: -160px;
+        margin-right: -160px;
+        border-bottom: 1px solid var(--color-neutral);  
+
+        .tekstkolom {
+            margin-left: 160px;
+            margin-right: 160px;
             color: var(--dark-accent);
-            margin-bottom: 50px;
+            padding-top: 60px;
+
+            a, a:visited {
+            color: var(--dark-accent);
+
+            &:hover {
+                text-decoration-color: var(--color-hover-02);
             }
-
-        .project-header {
-            padding-bottom: 30px;
-        }    
-
-            /* Project header link naar repo  */
-            .project-header a, a:visited {
-                color: var(--color-link);
-                text-decoration: none;
-                transition-duration: 0.5s;
-                }
-
-            .project-header a:before {
-                content: '➔';
-            }
-
-            /* Project header link naar repo hover */
-                .project-header a:hover {
-                    color: var(--color-hover-02);
-                    text-decoration: none;
-                }
-                    
- 
-            
-    /* WEEK INFORMATIE EN FOTOS             */
-    /* In het article zit het blokje met informatie over de week en foto's ernaast              */
-        article {
-            display: flex;
-            gap: 100px;
-            border-top: 1px solid var(--color-neutral);
-            padding-bottom: 60px;
-            margin-left: -160px;
-            margin-right: -160px;
-            border-bottom: 1px solid var(--color-neutral);
         }
+        }
+    }
 
-        /* Dit is voor de tekst gedeelte in het blokje article met informatie over de week     */
-            article .tekstkolom {
-                margin-left: 160px;
-                margin-right: 160px;
-                color: var(--dark-accent);
-                padding-top: 60px;
-            }
+    .article-reverse {
+        background-color: var(--darklight-accent);
+        border: 0;
+    }  
 
-            article .tekstkolom a, a:visited {
-                color: var(--dark-accent);
-
-                &:hover {
-                    text-decoration-color: var(--color-hover-02);
-                }
-            }
-
-            /* Dit is voor de tekst in de acrticle     */
-                article h2 {
-                    margin-top: 0px;
-                    padding-top: 0px;
-                }
-
-        .article-reverse {
-            background-color: var(--darklight-accent);
-            border: 0;
-        }               
-            
 
     /* EINDRESULTAAT GEDEELTE */
 
-        /* In dit blokje zit informatie met info over het eindresultaat en foto             */
-            .eindresultaat {
-            display: flex;
-            margin-left: -160px;
-            margin-right: -160px;
-            border-bottom: 1px solid var(--color-neutral);
-            gap: 50px;
-            padding: 50px 0;
-            }
+    .eindresultaat {
+    display: flex;
+    flex-direction: column;
+    margin-left: -160px;
+    margin-right: -160px;
+    border-bottom: 1px solid var(--color-neutral);
+    gap: 50px;
+    padding: 50px 0;
 
-            /* Tekst gedeelte in het .eindresultaat */
-                .eindresultaat .tekstkolom {
-                margin-left: 160px;
-                color: var(--dark-accent);
-                width: 150%;
+    @media (min-width: 1024px) {
+        flex-direction: row;
+    }
 
-                }
+    .tekstkolom {
+        margin-left: 160px;
+        color: var(--dark-accent);
+        width: 65%;
 
-                /* Voor de tekst in het eindresultaat             */
-                    .eindresultaat h2 {
-                        margin-top: 0px;
-                        padding-top: 0px;
-                        }
+        @media (min-width: 1024px) {
+            width: 150%;
+        }
+        
+        h2 {
+            margin-top: 0px;
+            padding-top: 0px;
+        }
 
-                /* De link naar het eindresultaat */
-                    .eindresultaat a, a:visited {
-                        color: var(--color-link);
-                        text-decoration: none;
-                        transition-duration: 0.5s;
-                        }
+        a, a:visited {
+            color: var(--color-link);
+            text-decoration: none;
+            transition-duration: 0.5s;
 
-                /* De pijl naast de link voor eindresultaat */    
-                    .eindresultaat span {
-                        color: var(--color-link);
-                        }
-
-                    /* De link tekst hover naar het eindresultaat  */
-                        .eindresultaat a:hover {
-                            color: var(--color-hover-02);
-                            text-decoration: none;
-                            }
-
-            /* Foto's in het eindresultaat              */
-                .eindresultaat img {
-                    align-self: center;
-                    margin-right: 160px;
-                    height: auto;
-                    width: 500px;
-                    }
             &:before {
                 content: '➔';
             }
 
-    /* BLOGS /LEARNING JOURNAL                */
-    /* Voor de styling van het vlak als de dropdown dicht is. */
-        .journal {
-            margin-bottom: 50px;
-        }  
-
-        .journal summary {
-        width: 100%;
-        height: 50px;
-        background-color: var(--dark-accent);
-        border-radius: 5px;
-        font-size: 20px;
-        box-sizing: border-box;
-        font-weight: bold;
-        padding-left: 10px;
-        align-content: center;
-        cursor: pointer;
-        color: var(--light);
-        }
-
-        /* De hover als je over de summary dropdown gaat */
-            .journal summary:hover {
-            background-color: var(--lightdark-accent);
+            &:hover {
+                color: var(--color-hover-02);
+                text-decoration: none;
             }
+        }
+    }
 
-            /* Styling van het vlak als de dropdown open is. */    
-                .journal details {   
-                margin-bottom: 40px;
+    img {
+        align-self: center;
+        height: auto;
+        width: 350px;
+
+        @media (min-width: 1024px) {
+            align-self: center;
+            margin-right: 160px;
+            height: auto;
+            width: 500px;
+            margin-left: 0;
+        }
+    }
+    }
+
+
+    /* BLOGS / LEARNING JOURNAL                */
+
+    .journal {
+        margin-bottom: 50px;
+
+        details {   
+            margin-bottom: 40px;
+           
+            summary {
+                width: 100%;
+                height: 50px;
+                background-color: var(--dark-accent);
+                border-radius: 5px;
+                font-size: 16px;
+                box-sizing: border-box;
+                font-weight: bold;
+                padding-left: 10px;
+                align-content: center;
+                cursor: pointer;
+                color: var(--light);
+
+                &:hover {
+                    background-color: var(--lightdark-accent);
                 }
 
-                /*Gaat over de project/sprint informatie bovenaan de details als je de dropdown opendoet met de sprint en naam en soort les */
-                    .journal .project-info {
-                    font-size: 15px;
-                    font-style: italic;
-                    padding-top: 0px;
-                    padding-bottom: 20px;
+                @media (min-width: 768px) {
+                    font-size: 18px;
+                }
+
+                @media (min-width: 1024px) {
+                    font-size: 20px;
+                }
+            }
+
+            .project-info {
+                font-size: 15px;
+                font-style: italic;
+                padding-top: 0px;
+                padding-bottom: 20px;
+            }
+
+            h3 {
+                padding-left: 30px;
+                margin-bottom: -10px;
+                padding-top:  10px;
+                font-size: 17px;
+            }
+
+            h4 {
+                padding-left: 30px;
+                margin-bottom: -10px;
+                padding-top:  10px;
+                font-size: 16px;
+            }
+
+            p {
+                padding-left: 30px;
+                padding-right: 50px;
+            }
+
+            ul {
+                padding-left: 50px;
+                padding-right: 50px;
+            }
+
+            ol {
+                padding-left: 50px;
+                padding-right: 50px;
+            }       
+            
+            /* Voor de span teksten in de dropdown, een quote van Joshua Porter o.a. op 14/09/2026    */
+            span {
+                font-style: italic;
+            }
+
+            a {
+            color: var(--dark-accent);
+            text-decoration: underline;
+
+                &:hover {
+                    text-decoration-color: var(--color-hover-02);
+                }
+            }   
+
+            /* Foto in de details 14 september    */       
+            .visuele {
+                display: flex;
+                margin-top: -10px;
+
+                img {
+                    width: auto;
+                    height: 270px;
+                    padding-top: 40px;     
+                    padding-left: 30px;      
                     }
+            }     
+            
+            /* Foto in de details bij 23 september & 26 oktober */
+            .fotoscheckout {
+                display: flex;
+                gap: 20px;
 
-                /* Voor kopjes teksten in de dropdown */
-                    .journal details h3 {
-                    padding-left: 30px;
-                    margin-bottom: -10px;
-                    padding-top:  10px;
-                    font-size: 17px;
-                    }
+                    img {
+                    height: auto;
+                    width: 200px;
+                    object-fit: cover;
+                    padding-left: 30px;      
+                }
+            }     
 
-                    .journal details h4 {
-                    padding-left: 30px;
-                    margin-bottom: -10px;
-                    padding-top:  10px;
-                    font-size: 16px;
-                    }
-                
-                /* Voor Paragraph teksten in de dropdown */
-                    .journal details p {
-                    padding-left: 30px;
-                    padding-right: 50px;
-                    }
+            /* Foto in de details bij 30 september */  
+            .screenshot {
+                height: 300px;
+                width: auto;
+                object-fit: cover;
+                padding-left: 30px;      
+            }
 
-                /* Dit is voor de styling van de list tekst in de dropdown    */
-                    .journal details ul {
-                    padding-left: 50px;
-                    padding-right: 50px;
-                    }
+            /* Foto in de details bij 9 november */  
+            .meme {
+                display: flex;
+                gap: 20px;
+                padding-top: 30px;
 
-                /* Dit is voor ordend lijst tekst in de dropdown    */
-                    .journal details ol {
-                    padding-left: 50px;
-                    padding-right: 50px;
-                    }
+                img {
+                    height: auto;
+                    width: 200px;
+                    padding-left: 30px;      
+                }
+            }
 
-                /* Voor de span teksten in de dropdown, een quote van Joshua Porter o.a.    */
-                    .journal details span {
-                    font-weight: italic;
-                    }
-
-                /* Deze link tag hoort bij bronnen linkjes */
-                    .journal details a {
-                    color: var(--dark-accent);
-                    text-decoration: underline;
-
-                        &:hover {
-                            text-decoration-color: var(--color-hover-02);
-                        }
-                    } 
-
-                    /* Foto in de details 14 september    */       
-                        .visuele {
-                        display: flex;
-                        margin-top: -10px;
-
-                        img {
-                            width: auto;
-                            height: 270px;
-                            padding-top: 40px;     
-                            padding-left: 30px;      
-                            }
-                        }
-
-                    /* Foto in de details bij 23 september & 26 oktober */
-                    .fotoscheckout {
-                        display: flex;
-                        gap: 20px;
-
-                         img {
-                            height: auto;
-                            width: 200px;
-                            object-fit: cover;
-                            padding-left: 30px;      
-                        }
-                    }     
-
-                    /* Foto in de details bij 30 september */  
-                    .screenshot {
-                        height: 300px;
-                        width: auto;
-                        object-fit: cover;
-                        padding-left: 30px;      
-                    }
-
-                    /* Foto in de details bij 9 november */  
-                    .meme {
-                        display: flex;
-                        gap: 20px;
-                        padding-top: 30px;
-
-                        img {
-                            height: auto;
-                            width: 200px;
-                            padding-left: 30px;      
-                        }
-                    }
-
-                    /* Foto in de details bij 9 december */  
-                    .voorbeeld {
-                        height: auto;
-                        width: 500px;
-                        padding-left: 30px;      
-                    }                            
-
-                    
-/* Dit is voor de back to top button */
-
-    /* Dit zorgt ervoor dat de scroll naar boven mooi gaat */
-        html {
-            scroll-behavior: smooth;
+            /* Foto in de details bij 9 december */  
+            .voorbeeld {
+                height: auto;
+                width: 500px;
+                padding-left: 30px;      
+            }                            
         }
+    }  
 
-    /* Dit is voor de button uiterlijk en animatie     */
-        .scrolltotop, .scrolltotop:visited {
-        width: 50px;  
-        height: 50px;
-        border-radius: 50px;
-        background-color: var(--color-interactive-dark);
-        color: var(--light);
-        border: 1px solid transparent;
-        font-size: 25px;
-        position: fixed;
-        right: 3%;
-        top: 90%;
-        cursor: pointer;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        text-decoration: none;
+            
+/* VOOR SCROLL TO TOP BUTTON */
 
-        opacity: 0;
-        pointer-events: none;
+.scrolltotop, .scrolltotop:visited {
+    width: 50px;  
+    height: 50px;
+    border-radius: 50px;
+    background-color: var(--color-interactive-dark);
+    color: var(--light);
+    border: 1px solid transparent;
+    font-size: 25px;
+    position: fixed;
+    right: 3%;
+    top: 90%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
 
-        animation-name: appear;
-        animation-timeline: scroll(root);
-        animation-range: 20% 30%;
-        animation-fill-mode: both;
-        }
+    opacity: 0;
+    pointer-events: none;
 
-        .scrolltotop:hover {
-            transform: translateY(-2px); 
-            transition: transform 0.2s ease;
-        }
+    animation-name: appear;
+    animation-timeline: scroll(root);
+    animation-range: 20% 30%;
+    animation-fill-mode: both;
+
+    &:hover {
+        transform: translateY(-2px); 
+        transition: transform 0.2s ease;
+    }
+}
 
     /* Keyframes voor de animatie  */
-        @keyframes appear {
+    @keyframes appear {
         from { 
-        opacity: 0;
-        pointer-events: none;
+            opacity: 0;
+            pointer-events: none;
         }
 
         to { 
-        opacity: 1;
-        pointer-events: auto;
+            opacity: 1;
+            pointer-events: auto;
         }
-        }
+    }
         
-
-    

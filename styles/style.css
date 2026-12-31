@@ -15,222 +15,225 @@
 
 /* ALL PAGES */
 
-    body {
+html {
+    scroll-behavior: smooth;
+}
+
+body {
     font-family: Verdana, Arial, Helvetica, sans-serif;
     background-color: var(--light-accent);
     margin: 0px;
     overflow-x: hidden;
     line-height: 1.4;
-    }
+}
 
-    main {
+main {
     margin-left: auto;
     margin-right: auto;
     width: 80%;
-    }
+}
 
-    h1 {
+h1 {
     margin-bottom: 50px;
     color: #0F172A;
-    }
+}
 
-    h2 {
+h2 {
     padding-top: 20px;
     margin-bottom: 50px;
     color: var(--dark-accent);  
-    }
+}
 
-    p { 
+p { 
     color: var(--dark-accent);
-    }
+}
 
-    /* Voor de Intro tekst van de pagina */
-    .intro {
-        font-weight: bold;
-        margin-bottom: 50px;
-        width: 100%;
-        color: var(--dark-accent);
+/* Voor de Intro tekst van de pagina */
+.intro {
+    font-weight: bold;
+    margin-bottom: 50px;
+    width: 100%;
+    color: var(--dark-accent);
 
-        @media (min-width: 1024px){
+    @media (min-width: 1024px){
         width: 80%;
-        }
-    }    
+    }
+}    
 
 
 /* HEADER */
 
-    header {
-        display: flex;
-        background-color: var(--dark-accent);
-        height: 70px;
-        padding: 0 20px;
-        align-items: center;
-        justify-content: space-between;
-        margin-bottom: 50px;
+header {
+    display: flex;
+    background-color: var(--dark-accent);
+    height: 70px;
+    padding: 0 30px 0 20px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 50px;
 
-        @media (min-width: 1024px){
-            padding-left: 15px;
-            padding-right: 70px;
-        }
-
-        .logo img {
-            width: auto;
-            height: 55px;
-            background-color: transparent;
-        }
-
-        .hamburger-button {
-            display: block;
-            cursor: pointer;
-            outline: none;
-            border: none;
-            background-color: transparent;
-            width: 30px;
-            height: auto;
-            flex-shrink: 0;
-
-            @media (min-width: 1024px) {
-                display: none;
-            }
-        }
-
-        .sluit-button {
-            display: none;
-            cursor: pointer;
-            outline: none;
-            border: none;
-            background-color: transparent;
-
-            @media (min-width: 1024px) {
-                display: none;
-            }
-        }
-
-        .NavMobile {
-            position: fixed;
-            inset: 70px 0 0 25%;
-            background-color: var(--dark-accent);
-            border: .2px solid var(--light-accent);
-            display: flex;
-            font-size: 16px;
-            height: 300px;
-
-            translate: 100% 0%;
-
-            @media (prefers-reduced-motion: no-preference) {
-                transition: translate 0.5s;
-            }
-
-            &.is-open {
-                translate: 0% 0%;
-            }
-
-        @media (min-width: 1024px){ 
-            display: none;
-        }
-        }
-
-        .NavMobile ul {
-        list-style: none;
-        display: flex;
-        flex-direction: column;
-        gap: 20px;
-        padding: 20px;
-        padding-left: 40px;
-
-        @media (min-width: 1024px){ 
-            list-style: none; 
-            display: flex;
-            flex-direction: row;
-            gap: 50px;
-        } 
-        }
-
-        .NavDesktop, ul {
-            display: none; 
-
-            @media (min-width: 1024px){ 
-            list-style: none; 
-            display: flex;
-            flex-direction: row;
-            gap: 50px;
-            font-size: 20px;
-            }
-        }
-
-        li a:link, 
-        li a:visited {
-            text-decoration: none;
-            color: var(--light);
-        }
-
-        li a:hover {
-            text-decoration: underline;
-            text-decoration-color: var(---light-accent);
-            text-underline-offset: 7px;
-        }
-
-        li a.active {
-            text-decoration: underline;
-            text-decoration-color: var(--color-hover-02);
-            text-underline-offset: 7px;
-        }
+    @media (min-width: 1024px){
+        padding: 0 50px;
     }
 
-    body:has(.NavMobile.is-open) {
-        overflow: hidden;
+    .logo img {
+        width: auto;
+        height: 55px;
+        background-color: transparent;
     }
-        
-    body:has(.NavMobile.is-open) .sluit-button {
+
+    .hamburger-button {
         display: block;
+        cursor: pointer;
+        outline: none;
+        border: none;
+        background-color: transparent;
         width: 30px;
         height: auto;
+        flex-shrink: 0;
 
         @media (min-width: 1024px) {
             display: none;
         }
     }
 
-    body:has(.NavMobile.is-open) .hamburger-button {
+    .sluit-button {
         display: none;
-    }   
-    
-
-/* HOME */
-
-    .introductie {
-        margin-left: -50px;
-        margin-right: -50px;
-        margin-top: -50px;
-        border-bottom: 1px solid var(--color-neutral);
+        cursor: pointer;
+        outline: none;
+        border: none;
+        background-color: transparent;
 
         @media (min-width: 1024px) {
-            margin-left: -160px;
-            margin-right: -160px;
-            height: 300px;
+            display: none;
+        }
+    }
+
+    .NavMobile {
+        position: fixed;
+        inset: 70px 0 0 25%;
+        background-color: var(--dark-accent);
+        border: .2px solid var(--light-accent);
+        display: flex;
+        font-size: 16px;
+        height: 300px;
+
+        translate: 100% 0%;
+
+        @media (prefers-reduced-motion: no-preference) {
+            transition: translate 0.5s;
         }
 
-        h1 {
-            padding-top: 50px;
-            margin-left: auto;
-            margin-right: auto;
-            width: 80%; 
-            color: var(--dark-accent);
-            font-size: 25px;
+        &.is-open {
+            translate: 0% 0%;
+        }
+
+    @media (min-width: 1024px){ 
+        display: none;
+    }
+    }
+
+    .NavMobile ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    padding-left: 40px;
+
+    @media (min-width: 1024px){ 
+        list-style: none; 
+        display: flex;
+        flex-direction: row;
+        gap: 50px;
+    } 
+    }
+
+    .NavDesktop, ul {
+        display: none; 
+
+        @media (min-width: 1024px){ 
+        list-style: none; 
+        display: flex;
+        flex-direction: row;
+        gap: 50px;
+        font-size: 20px;
+        }
+    }
+
+    li a:link, 
+    li a:visited {
+        text-decoration: none;
+        color: var(--light);
+    }
+
+    li a:hover {
+        text-decoration: underline;
+        text-decoration-color: var(---light-accent);
+        text-underline-offset: 7px;
+    }
+
+    li a.active {
+        text-decoration: underline;
+        text-decoration-color: var(--color-hover-02);
+        text-underline-offset: 7px;
+    }
+}
+
+body:has(.NavMobile.is-open) {
+    overflow: hidden;
+}
+    
+body:has(.NavMobile.is-open) .sluit-button {
+    display: block;
+    width: 30px;
+    height: auto;
+
+    @media (min-width: 1024px) {
+        display: none;
+    }
+}
+
+body:has(.NavMobile.is-open) .hamburger-button {
+    display: none;
+}   
+    
+
+/* HOME PAGINA */
+
+.introductie {
+    margin-left: -50px;
+    margin-right: -50px;
+    margin-top: -50px;
+    border-bottom: 1px solid var(--color-neutral);
+
+    @media (min-width: 1024px) {
+        margin-left: -160px;
+        margin-right: -160px;
+        height: 300px;
+    }
+
+    h1 {
+        padding-top: 50px;
+        margin-left: auto;
+        margin-right: auto;
+        width: 80%; 
+        color: var(--dark-accent);
+        font-size: 25px;
+
+        @media (min-width: 1024px) {
+            font-size: 30px;
+        }
+
+        span {
+            font-size: 40px;
 
             @media (min-width: 1024px) {
-                font-size: 30px;
-            }
-
-            span {
-                font-size: 40px;
-
-                @media (min-width: 1024px) {
-                    font-size: 90px;
-                }
+                font-size: 90px;
             }
         }
-    }         
+    }
+}         
 
     /* Het vlak gedeelte van het voorstellen stukje             */
     .voorstellen {
@@ -370,131 +373,93 @@
     }
  
 
-/* WE LOVE WE PAGINA */        
-    .lezing {
-        border-top: 1px solid var(--color-neutral);
-        margin-left: -160px;
-        margin-right: -160px;
-        margin-top: 50px;
+/* WE LOVE WE PAGINA */      
 
-        .tekstkolom {
-            margin-left: 160px;
-            margin-right: 160px;
+.lezing {
+    border-top: 1px solid var(--color-neutral);
+    margin-left: -160px;
+    margin-right: -160px;
+    margin-top: 50px;
+
+    .tekstkolom {
+        margin-left: 160px;
+        margin-right: 160px;
+        color: var(--dark-accent);
+
+        .lezing-info {
+            font-size: 15px;
+            font-style: italic;
+            margin-top:-40px;
+            padding-bottom: 20px;
+        }  
+
+        a, a:visited {
             color: var(--dark-accent);
-
-            .lezing-info {
-                font-size: 15px;
-                font-style: italic;
-                margin-top:-40px;
-                padding-bottom: 20px;
-            }  
-
-            a, a:visited {
-                color: var(--dark-accent);
-            }
         }
     }
+}
 
-/* VRAGENLIJST/ZELFTEST BLOK 2 PAGINA */        
-    .vraag {
-        border-top: 1px solid var(--color-neutral);
-        margin-left: -160px;
-        margin-right: -160px;
-        margin-top: 50px;
 
-        .tekstkolom {
-            margin-left: 160px;
-            margin-right: 160px;
+/* VRAGENLIJST/ZELFTEST BLOK 2 PAGINA */   
+
+.vraag {
+    border-top: 1px solid var(--color-neutral);
+    margin-left: -160px;
+    margin-right: -160px;
+    margin-top: 50px;
+
+    .tekstkolom {
+        margin-left: 160px;
+        margin-right: 160px;
+        color: var(--dark-accent);
+
+        .punten {
+            font-size: 15px;
+            font-weight: bold;
+            margin-top: -40px;
+            padding-bottom: 20px;
+        }  
+
+        a, a:visited {
             color: var(--dark-accent);
+        }
 
-            .punten {
-                font-size: 15px;
-                font-weight: bold;
-                margin-top: -40px;
-                padding-bottom: 20px;
-            }  
-
-            a, a:visited {
-                color: var(--dark-accent);
-            }
-
-            a:hover {
-                text-decoration-color: var(--color-hover-02);
-            }
+        a:hover {
+            text-decoration-color: var(--color-hover-02);
         }
     }
+}
 
-    /* OEFENPAGINA'S PAGINA */        
-    .oefenpagina {
-        border-top: 1px solid var(--color-neutral);
-        margin-left: -160px;
-        margin-right: -160px;
-        margin-top: 50px;
 
-        .tekstkolom {
-            margin-left: 160px;
-            margin-right: 160px;
+/* OEFENPAGINA'S PAGINA */      
+
+.oefenpagina {
+    border-top: 1px solid var(--color-neutral);
+    margin-left: -160px;
+    margin-right: -160px;
+    margin-top: 50px;
+
+    .tekstkolom {
+        margin-left: 160px;
+        margin-right: 160px;
+        color: var(--dark-accent);
+
+        .pagina-info {
+            font-size: 15px;
+            font-style: italic;
+            margin-top: -40px;
+            padding-bottom: 20px;
+        }  
+
+        a, a:visited {
             color: var(--dark-accent);
+        }
 
-            .pagina-info {
-                font-size: 15px;
-                font-style: italic;
-                margin-top: -40px;
-                padding-bottom: 20px;
-            }  
-
-            a, a:visited {
-                color: var(--dark-accent);
-            }
-
-            a:hover {
-                text-decoration-color: var(--color-hover-02);
-            }
+        a:hover {
+            text-decoration-color: var(--color-hover-02);
         }
     }
-  
-/* BRONNEN PAGINA. Gebruik ik niet meer op dit moment */
-
-    /* De container van de vlakken */
-    .vlakken { 
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    gap: 20px;
-    background-color: transparent;
-
-        .bronnen-vlak { 
-            height: 300px;
-            background-color: var(--dark-accent);
-            padding: 0px 10px 15px 15px;
-            border-radius: 5px;
-
-            h2 {
-                padding-left: 15px;
-                padding-top: 0px;
-                margin-bottom: 30px;
-                color: var(--light);
-            }
-
-            ul {
-                list-style: none;
-                color: var(--light);
-                padding-left: 15px;
-            }
-
-            li a, a:visited {
-                background-color: transparent;
-                color: var(--light);
-                text-decoration: none;
-                font-size: 16px;
-            }
-
-            li a:hover {
-                text-decoration: underline;
-                text-decoration-color: var(---light-accent);
-                text-underline-offset: 3px;
-            }
-        }
-    }
+}
 
 
 /* FOOTER        */
@@ -517,3 +482,46 @@
             }
         }
     }
+
+
+/* BRONNEN PAGINA. Gebruik ik niet meer op dit moment */
+
+.vlakken { 
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    background-color: transparent;
+
+    .bronnen-vlak { 
+        height: 300px;
+        background-color: var(--dark-accent);
+        padding: 0px 10px 15px 15px;
+        border-radius: 5px;
+
+        h2 {
+            padding-left: 15px;
+            padding-top: 0px;
+            margin-bottom: 30px;
+            color: var(--light);
+        }
+
+        ul {
+            list-style: none;
+            color: var(--light);
+            padding-left: 15px;
+        }
+
+        li a, a:visited {
+            background-color: transparent;
+            color: var(--light);
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        li a:hover {
+            text-decoration: underline;
+            text-decoration-color: var(---light-accent);
+            text-underline-offset: 3px;
+        }
+    }
+}
