@@ -333,8 +333,8 @@ body:has(.NavMobile.is-open) .hamburger-button {
                 border-radius: 5px;
 
                 @media (min-width: 1024px) { 
-                max-width: 370px;
-                height: 250px;
+                    max-width: 370px;
+                    height: 250px;
                 }
 
                 img {
@@ -343,8 +343,8 @@ body:has(.NavMobile.is-open) .hamburger-button {
                     object-fit: cover;
 
                     @media (min-width: 1024px) { 
-                    width: 370px;
-                    height: 200px;
+                        width: 370px;
+                        height: 200px;
                     }
                 }
 

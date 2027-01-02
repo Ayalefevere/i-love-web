@@ -14,7 +14,7 @@ naam en een button om naar de pagina te gaan van het project     */
     row-gap: 50px;
 
     @media (min-width: 1024px){
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: 1fr 1fr;      
     }
 
     .card img {
@@ -112,10 +112,10 @@ naam en een button om naar de pagina te gaan van het project     */
                 }   
 
                 &:hover {
-                background-color: var(--dark-accent);
-                color: var(--light);
-                transform: translateX(3px); 
-                transition: transform 0.2s ease;
+                    background-color: var(--dark-accent);
+                    color: var(--light);
+                    transform: translateX(3px); 
+                    transition: transform 0.2s ease;
                 }                
             }
         }  
