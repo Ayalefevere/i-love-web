@@ -236,7 +236,12 @@ naam en een button om naar de pagina te gaan van het project     */
     img {
         align-self: center;
         height: auto;
-        width: 350px;
+        width: 300px;
+
+        @media (min-width: 768px) {
+            height: auto;
+            width: 400px;
+        }
 
         @media (min-width: 1024px) {
             align-self: center;
