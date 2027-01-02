@@ -206,7 +206,7 @@ naam en een button om naar de pagina te gaan van het project     */
     .tekstkolom {
         margin-left: 160px;
         color: var(--dark-accent);
-        width: 65%;
+        margin-right: 160px;
 
         @media (min-width: 1024px) {
             width: 150%;
