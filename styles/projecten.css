@@ -56,6 +56,7 @@ naam en een button om naar de pagina te gaan van het project     */
                 padding-top: 0px;
                 font-size: 18px;
                 color: var(--dark-accent);
+                margin-top: 10px;
             }  
             
             a, a:visited {
