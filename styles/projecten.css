@@ -351,9 +351,10 @@ naam en een button om naar de pagina te gaan van het project     */
                     }
             }     
             
-            /* Foto in de details bij 23 september & 26 oktober */
+            /* Foto('s) in de details bij 23 september & 26 oktober */
             .fotoscheckout {
                 display: flex;
+                flex-wrap: wrap;
                 gap: 20px;
 
                     img {
@@ -366,15 +367,20 @@ naam en een button om naar de pagina te gaan van het project     */
 
             /* Foto in de details bij 30 september */  
             .screenshot {
-                height: 300px;
+                height: 200px;
                 width: auto;
                 object-fit: cover;
-                padding-left: 30px;      
+                padding-left: 30px;   
+                
+                @media (min-width: 768px) {
+                    height: 300px;
+                }
             }
 
             /* Foto in de details bij 9 november */  
             .meme {
                 display: flex;
+                flex-wrap: wrap;
                 gap: 20px;
                 padding-top: 30px;
 
@@ -387,9 +393,22 @@ naam en een button om naar de pagina te gaan van het project     */
 
             /* Foto in de details bij 9 december */  
             .voorbeeld {
-                height: auto;
-                width: 500px;
-                padding-left: 30px;      
+                height: 100px;
+                width: 250px;
+                padding-left: 30px;  
+
+                @media (min-width: 450px) {
+                    height: auto;
+                    width: 330px;
+                }
+
+                @media (min-width: 550px) {
+                    width: 400px;
+                }
+
+                @media (min-width: 768px) {
+                    width: 500px;
+                }
             }                            
         }
     }  
