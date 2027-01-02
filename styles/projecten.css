@@ -10,7 +10,7 @@ naam en een button om naar de pagina te gaan van het project     */
 .project {
     display: grid;
     grid-template-columns: 1fr;
-    column-gap: 80px;
+    column-gap: 50px;
     row-gap: 50px;
 
     @media (min-width: 1024px){
