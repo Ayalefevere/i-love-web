@@ -425,7 +425,7 @@ naam en een button om naar de pagina te gaan van het project     */
     border: 1px solid transparent;
     font-size: 25px;
     position: fixed;
-    right: 3%;
+    right: 5%;
     top: 90%;
     cursor: pointer;
     display: flex;
@@ -444,6 +444,10 @@ naam en een button om naar de pagina te gaan van het project     */
     &:hover {
         transform: translateY(-2px); 
         transition: transform 0.2s ease;
+    }
+
+    @media (min-width: 1024px) {
+        right: 3%
     }
 }
 
