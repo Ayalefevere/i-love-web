@@ -170,10 +170,9 @@ naam en een button om naar de pagina te gaan van het project     */
             margin-left: 160px;
             margin-right: 160px;
             color: var(--dark-accent);
-            padding-top: 60px;
 
             a, a:visited {
-            color: var(--dark-accent);
+                color: var(--dark-accent);
 
             &:hover {
                 text-decoration-color: var(--color-hover-02);
