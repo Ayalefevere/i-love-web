@@ -351,25 +351,39 @@ body:has(.NavMobile.is-open) .hamburger-button {
                 }
             }
 
-            /* Voor de tekst om naar alle projecten te gaan     */
             a, a:visited {
-                padding-right: 10px;
                 text-decoration: none;
-                justify-self: flex-end;
                 color: var(--dark-accent);
 
-                @media (min-width: 768px){
-                margin-right: 15px;
-                grid-column: 1 / -1; 
-                }
-
                 &:hover {
+                    transform: translateY(-2px); 
+                    transition: transform 0.2s ease;
+                }
+            }
+        }
+
+        /* Voor de tekst om naar alle projecten te gaan     */
+        .recent, .recent:visited {
+            text-decoration: none;
+            display: flex;
+            justify-content: end;
+            color: var(--dark-accent);
+            width: 100%;
+            max-width: 440px;
+            margin-top: 20px;
+
+            &:hover {
                 color: var(--color-hover-01);
                 transform: translateY(-2px); 
                 transition: transform 0.2s ease;
             }
-            }
-        }
+
+            @media (min-width: 768px) { 
+                max-width: none;
+                width: 89%;
+                justify-content: end;
+            }            
+        }        
     }
  
 
